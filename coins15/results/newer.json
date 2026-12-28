@@ -1,0 +1,298 @@
+{
+ "made": "2026-12-28 08:31 UTC",
+ "fingerprint": "0a33a54d7b2720872555bee77c47fa216c9f02c200f9c5fdd0fd270cf7789151",
+ "first_buy": "2022-01-03",
+ "last_day": "2026-11-29",
+ "setting": {
+  "back_days": 84,
+  "hold": 5
+ },
+ "verdict": "NO",
+ "marks": {
+  "ended with more than holding Bitcoin": false,
+  "ended with more than Bitcoin with the same cash rule": false,
+  "ended with more than holding all 15 equally": true,
+  "worst drop no deeper than Bitcoin's": false,
+  "ahead of Bitcoin in at least 3 of the 5 years": false,
+  "still ahead of Bitcoin without its best year": false,
+  "still ahead of Bitcoin without its best coin": false,
+  "better than at least 95% of random picks": false,
+  "still ahead of Bitcoin at double costs": false,
+  "still ahead of Bitcoin when it trades a day late": false,
+  "at least 3 of the 4 groups ahead of Bitcoin": false,
+  "ahead of Bitcoin on the older prices too": true,
+  "lead unlikely to be luck": false
+ },
+ "figures": {
+  "rule": {
+   "final": 290.05,
+   "result_pct": -71.0,
+   "per_year_pct": -22.3,
+   "worst_drop_pct": 76.8,
+   "sharpe": -0.208,
+   "by_year_pct": {
+    "2022": 0.0,
+    "2023": -1.0,
+    "2024": -7.8,
+    "2025": -54.5,
+    "2026": -30.2
+   }
+  },
+  "equal": {
+   "final": 109.98,
+   "result_pct": -89.0,
+   "per_year_pct": -36.2,
+   "worst_drop_pct": 89.9,
+   "sharpe": -0.258,
+   "by_year_pct": {
+    "2022": -82.0,
+    "2023": 56.6,
+    "2024": 12.0,
+    "2025": -50.6,
+    "2026": -29.3
+   }
+  },
+  "equal_cash": {
+   "final": 316.49,
+   "result_pct": -68.4,
+   "per_year_pct": -20.9,
+   "worst_drop_pct": 75.9,
+   "sharpe": -0.235,
+   "by_year_pct": {
+    "2022": 0.0,
+    "2023": -9.2,
+    "2024": -6.1,
+    "2025": -54.5,
+    "2026": -18.4
+   }
+  },
+  "btc_cash": {
+   "final": 1761.27,
+   "result_pct": 76.1,
+   "per_year_pct": 12.2,
+   "worst_drop_pct": 42.9,
+   "sharpe": 0.513,
+   "by_year_pct": {
+    "2022": 0.0,
+    "2023": 43.7,
+    "2024": 86.3,
+    "2025": -17.1,
+    "2026": -20.7
+   }
+  },
+  "btc": {
+   "final": 1266.61,
+   "result_pct": 26.7,
+   "per_year_pct": 4.9,
+   "worst_drop_pct": 66.7,
+   "sharpe": 0.341,
+   "by_year_pct": {
+    "2022": -65.1,
+    "2023": 155.6,
+    "2024": 121.3,
+    "2025": -6.3,
+    "2026": -31.5
+   }
+  },
+  "about_the_rule": {
+   "choices": 259,
+   "choices_in_cash": 125,
+   "coins_used": 50,
+   "costs": 96.53,
+   "traded_per_choice": 0.59,
+   "stopped_trading_while_held": [],
+   "earned_by_coin": {
+    "TRB": 110.87,
+    "XRP": 92.2,
+    "DOGE": 66.81,
+    "SOL": 66.73,
+    "SUI": 54.27,
+    "SEI": 24.14,
+    "ORDI": 19.7,
+    "ETH": 13.43,
+    "AAVE": 12.68,
+    "WIF": 12.49,
+    "MATIC": 8.69,
+    "PEPE": 8.27,
+    "TRX": 7.23,
+    "BLZ": 6.29,
+    "WLD": 3.0,
+    "INJ": -0.31,
+    "ZEC": -0.92,
+    "FET": -4.37,
+    "LDO": -5.33,
+    "BCH": -5.96,
+    "RUNE": -8.74,
+    "VIRTUAL": -11.51,
+    "OP": -11.54,
+    "TAO": -14.34,
+    "GALA": -14.49,
+    "PEOPLE": -14.82,
+    "AVAX": -16.57,
+    "FIL": -16.84,
+    "1000SATS": -20.71,
+    "ARB": -21.01,
+    "BTC": -23.03,
+    "APE": -23.55,
+    "PUMP": -23.95,
+    "TIA": -25.65,
+    "BONK": -25.72,
+    "PENGU": -28.53,
+    "FTM": -31.3,
+    "SHIB": -31.38,
+    "RNDR": -31.78,
+    "LTC": -42.46,
+    "FLOKI": -49.72,
+    "BNB": -50.62,
+    "APT": -59.97,
+    "UNI": -62.44,
+    "HBAR": -73.66,
+    "LINK": -76.18,
+    "ADA": -76.56,
+    "CFX": -81.53,
+    "NEAR": -85.22,
+    "ENA": -146.06
+   },
+   "groups_final": [
+    73.9,
+    30.87,
+    107.29,
+    78.0
+   ],
+   "lead_by_year": {
+    "2022": 1.052,
+    "2023": -0.948,
+    "2024": -0.876,
+    "2025": -0.721,
+    "2026": 0.019
+   },
+   "yearly_lead_this_much_history_can_show_pct": 34.8
+  },
+  "checks": {
+   "years_ahead": 2,
+   "years": 5,
+   "lead_without_best_year": -2.526,
+   "best_coin": "TRB",
+   "final_without_best_coin": 265.89,
+   "final_before_costs": 330.07,
+   "random_middle": 329.98,
+   "random_share_as_good": 0.4994,
+   "reshuffles_ahead": 0.0998,
+   "final_double_costs": 254.86,
+   "btc_double_costs": 1264.07,
+   "final_day_late": 264.17,
+   "btc_day_late": 1289.52,
+   "groups_ahead": 0
+  }
+ },
+ "information": {
+  "other_settings": [
+   {
+    "setting": {
+     "back_days": 28,
+     "hold": 3
+    },
+    "final": 380.22,
+    "result_pct": -62.0,
+    "per_year_pct": -17.9,
+    "worst_drop_pct": 69.3,
+    "sharpe": -0.089,
+    "by_year_pct": {
+     "2022": 0.0,
+     "2023": 0.7,
+     "2024": -14.7,
+     "2025": -50.0,
+     "2026": -11.5
+    }
+   },
+   {
+    "setting": {
+     "back_days": 28,
+     "hold": 5
+    },
+    "final": 453.16,
+    "result_pct": -54.7,
+    "per_year_pct": -14.9,
+    "worst_drop_pct": 65.0,
+    "sharpe": -0.071,
+    "by_year_pct": {
+     "2022": 0.0,
+     "2023": -0.7,
+     "2024": -8.2,
+     "2025": -40.5,
+     "2026": -16.4
+    }
+   },
+   {
+    "setting": {
+     "back_days": 84,
+     "hold": 3
+    },
+    "final": 255.09,
+    "result_pct": -74.5,
+    "per_year_pct": -24.3,
+    "worst_drop_pct": 79.2,
+    "sharpe": -0.168,
+    "by_year_pct": {
+     "2022": 0.0,
+     "2023": -7.4,
+     "2024": -11.2,
+     "2025": -55.1,
+     "2026": -30.8
+    }
+   }
+  ],
+  "with_todays_15_only": 2494.27,
+  "todays_15": [
+   "ADA",
+   "BNB",
+   "BTC",
+   "DOGE",
+   "ENA",
+   "ETH",
+   "NEAR",
+   "PEPE",
+   "SOL",
+   "SUI",
+   "TRX",
+   "UNI",
+   "WLD",
+   "XRP",
+   "ZEC"
+  ],
+  "since_april_2024_pct": {
+   "rule": -73.0,
+   "btc": -15.8
+  },
+  "latest_choice": [
+   [
+    20759,
+    [
+     "NEAR",
+     "ZEC",
+     "ENA",
+     "UNI",
+     "PEPE"
+    ]
+   ],
+   [
+    20766,
+    [
+     "ZEC",
+     "NEAR",
+     "UNI",
+     "PEPE",
+     "ENA"
+    ]
+   ],
+   [
+    20773,
+    []
+   ],
+   [
+    20780,
+    []
+   ]
+  ]
+ }
+}
