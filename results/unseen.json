@@ -1,0 +1,555 @@
+{
+ "made": "2026-12-28 01:54 UTC",
+ "fingerprint": "9550918b76bfb645be6c26d5c1e2a5151803460a0c972f8a2302c25b5a87e864",
+ "pairs": {
+  "trend_pullback EURUSD": {
+   "trades": 1789,
+   "net": -197.00004619227784,
+   "average": -0.1101174098335818,
+   "win_rate": 0.44326439351593067,
+   "break_even": 0.5030198063876172,
+   "profit_factor": 0.786625179948839,
+   "max_drawdown": 206.62917495261925,
+   "average_win": 0.9158362235183906,
+   "average_loss": 0.9269660355847004,
+   "account_stop_hit": "2025-02-18",
+   "by_year": {
+    "2024": {
+     "trades": 658,
+     "net": -90.27
+    },
+    "2025": {
+     "trades": 536,
+     "net": -65.24
+    },
+    "2026": {
+     "trades": 595,
+     "net": -41.49
+    }
+   },
+   "ended_by": {
+    "target": 692,
+    "stop": 883,
+    "time": 214
+   },
+   "refused": {
+    "small": 1546,
+    "rules": 5124,
+    "loss_stop": 0
+   },
+   "average_cost": 0.0999,
+   "average_minutes": 69.8,
+   "average_size": 1177.194,
+   "luck": 1.0,
+   "random_average": -0.09911484349898633,
+   "random_share_as_good": 0.698,
+   "net_with_higher_costs": -249.0409791870156,
+   "older_net": -163.72717983724596,
+   "setting": {
+    "adx_min": 25,
+    "ema": 20
+   },
+   "luck_adjusted": 1.0,
+   "marks": {
+    "enough trades": true,
+    "made money after costs": false,
+    "unlikely to be luck": false,
+    "profit factor": false,
+    "better than random entries": false,
+    "drawdown under the account stop": false,
+    "still made money with 1.5 times the costs": false,
+    "made money in two of the three years": false,
+    "made money on the older prices too": false
+   },
+   "passed": false
+  },
+  "breakout EURUSD": {
+   "trades": 1194,
+   "net": -160.32666751101465,
+   "average": -0.13427694096399886,
+   "win_rate": 0.4338358458961474,
+   "break_even": 0.5025014496951692,
+   "profit_factor": 0.7586431911218368,
+   "max_drawdown": 161.02865228371166,
+   "average_win": 0.9728682160064028,
+   "average_loss": 0.9826514843229753,
+   "account_stop_hit": "2026-02-04",
+   "by_year": {
+    "2024": {
+     "trades": 523,
+     "net": -59.24
+    },
+    "2025": {
+     "trades": 298,
+     "net": -25.95
+    },
+    "2026": {
+     "trades": 373,
+     "net": -75.13
+    }
+   },
+   "ended_by": {
+    "target": 497,
+    "stop": 658,
+    "time": 39
+   },
+   "refused": {
+    "small": 223,
+    "rules": 734,
+    "loss_stop": 0
+   },
+   "average_cost": 0.1114,
+   "average_minutes": 50.0,
+   "average_size": 1306.5327,
+   "luck": 1.0,
+   "random_average": -0.08863565450089791,
+   "random_share_as_good": 0.958,
+   "net_with_higher_costs": -190.58621118982086,
+   "older_net": -189.06596355790572,
+   "setting": {
+    "lookback": 12,
+    "vol": 1.25
+   },
+   "luck_adjusted": 1.0,
+   "marks": {
+    "enough trades": true,
+    "made money after costs": false,
+    "unlikely to be luck": false,
+    "profit factor": false,
+    "better than random entries": false,
+    "drawdown under the account stop": false,
+    "still made money with 1.5 times the costs": false,
+    "made money in two of the three years": false,
+    "made money on the older prices too": false
+   },
+   "passed": false
+  },
+  "mean_reversion EURUSD": {
+   "trades": 957,
+   "net": -125.05119050416735,
+   "average": -0.13067000052682065,
+   "win_rate": 0.4284221525600836,
+   "break_even": 0.49771613123019187,
+   "profit_factor": 0.7564218134451286,
+   "max_drawdown": 136.78555971297868,
+   "average_win": 0.9471736889178941,
+   "average_loss": 0.9385601516645409,
+   "account_stop_hit": "2026-06-04",
+   "by_year": {
+    "2024": {
+     "trades": 409,
+     "net": -64.79
+    },
+    "2025": {
+     "trades": 259,
+     "net": -2.39
+    },
+    "2026": {
+     "trades": 289,
+     "net": -57.87
+    }
+   },
+   "ended_by": {
+    "target": 377,
+    "stop": 497,
+    "time": 83
+   },
+   "refused": {
+    "small": 141,
+    "rules": 1114,
+    "loss_stop": 0
+   },
+   "average_cost": 0.1089,
+   "average_minutes": 59.1,
+   "average_size": 1266.4577,
+   "luck": 1.0,
+   "random_average": -0.1203356447574584,
+   "random_share_as_good": 0.638,
+   "net_with_higher_costs": -187.39422042735686,
+   "older_net": -44.48758471425485,
+   "setting": {
+    "adx_max": 25,
+    "width": 2.0
+   },
+   "luck_adjusted": 1.0,
+   "marks": {
+    "enough trades": true,
+    "made money after costs": false,
+    "unlikely to be luck": false,
+    "profit factor": false,
+    "better than random entries": false,
+    "drawdown under the account stop": false,
+    "still made money with 1.5 times the costs": false,
+    "made money in two of the three years": false,
+    "made money on the older prices too": false
+   },
+   "passed": false
+  },
+  "trend_pullback XAUUSD": {
+   "trades": 2298,
+   "net": -275.74305939032763,
+   "average": -0.11999262810719218,
+   "win_rate": 0.43994778067885115,
+   "break_even": 0.5032322617671109,
+   "profit_factor": 0.7754566357294147,
+   "max_drawdown": 282.91346980683824,
+   "average_win": 0.9419128583245713,
+   "average_loss": 0.9541701314347079,
+   "account_stop_hit": "2024-10-15",
+   "by_year": {
+    "2024": {
+     "trades": 843,
+     "net": -115.18
+    },
+    "2025": {
+     "trades": 764,
+     "net": -64.4
+    },
+    "2026": {
+     "trades": 691,
+     "net": -96.16
+    }
+   },
+   "ended_by": {
+    "target": 920,
+    "stop": 1196,
+    "time": 182
+   },
+   "refused": {
+    "small": 8,
+    "rules": 3937,
+    "loss_stop": 0
+   },
+   "average_cost": 0.1362,
+   "average_minutes": 56.9,
+   "average_size": 0.1878,
+   "luck": 1.0,
+   "random_average": -0.12621669604983163,
+   "random_share_as_good": 0.352,
+   "net_with_higher_costs": -385.33272170892354,
+   "older_net": -510.1108291035109,
+   "setting": {
+    "adx_min": 20,
+    "ema": 50
+   },
+   "luck_adjusted": 1.0,
+   "marks": {
+    "enough trades": true,
+    "made money after costs": false,
+    "unlikely to be luck": false,
+    "profit factor": false,
+    "better than random entries": false,
+    "drawdown under the account stop": false,
+    "still made money with 1.5 times the costs": false,
+    "made money in two of the three years": false,
+    "made money on the older prices too": false
+   },
+   "passed": false
+  },
+  "breakout XAUUSD": {
+   "trades": 962,
+   "net": -140.382668578644,
+   "average": -0.14592792991543035,
+   "win_rate": 0.42723492723492723,
+   "break_even": 0.5007010567990128,
+   "profit_factor": 0.743827724769738,
+   "max_drawdown": 147.38266857864392,
+   "average_win": 0.9917721489155606,
+   "average_loss": 0.9945572083174943,
+   "account_stop_hit": "2025-08-28",
+   "by_year": {
+    "2024": {
+     "trades": 423,
+     "net": -73.0
+    },
+    "2025": {
+     "trades": 311,
+     "net": -31.87
+    },
+    "2026": {
+     "trades": 228,
+     "net": -35.51
+    }
+   },
+   "ended_by": {
+    "target": 405,
+    "stop": 546,
+    "time": 11
+   },
+   "refused": {
+    "small": 2,
+    "rules": 737,
+    "loss_stop": 0
+   },
+   "average_cost": 0.1389,
+   "average_minutes": 29.2,
+   "average_size": 0.1996,
+   "luck": 1.0,
+   "random_average": -0.11477623651992405,
+   "random_share_as_good": 0.852,
+   "net_with_higher_costs": -168.57875898954717,
+   "older_net": -284.6720503854928,
+   "setting": {
+    "lookback": 12,
+    "vol": 1.25
+   },
+   "luck_adjusted": 1.0,
+   "marks": {
+    "enough trades": true,
+    "made money after costs": false,
+    "unlikely to be luck": false,
+    "profit factor": false,
+    "better than random entries": false,
+    "drawdown under the account stop": false,
+    "still made money with 1.5 times the costs": false,
+    "made money in two of the three years": false,
+    "made money on the older prices too": false
+   },
+   "passed": false
+  },
+  "mean_reversion XAUUSD": {
+   "trades": 541,
+   "net": -85.6534872439142,
+   "average": -0.15832437568191166,
+   "win_rate": 0.4214417744916821,
+   "break_even": 0.502788860647768,
+   "profit_factor": 0.720353568702084,
+   "max_drawdown": 90.65348724391399,
+   "average_win": 0.9677131282734304,
+   "average_loss": 0.9785689472532152,
+   "account_stop_hit": null,
+   "by_year": {
+    "2024": {
+     "trades": 180,
+     "net": -30.45
+    },
+    "2025": {
+     "trades": 201,
+     "net": -35.38
+    },
+    "2026": {
+     "trades": 160,
+     "net": -19.82
+    }
+   },
+   "ended_by": {
+    "target": 215,
+    "stop": 302,
+    "time": 24
+   },
+   "refused": {
+    "small": 2,
+    "rules": 625,
+    "loss_stop": 0
+   },
+   "average_cost": 0.1461,
+   "average_minutes": 43.6,
+   "average_size": 0.2025,
+   "luck": 1.0,
+   "random_average": -0.138482017740813,
+   "random_share_as_good": 0.7,
+   "net_with_higher_costs": -103.26756424270688,
+   "older_net": -100.9756134611093,
+   "setting": {
+    "adx_max": 20,
+    "width": 2.0
+   },
+   "luck_adjusted": 1.0,
+   "marks": {
+    "enough trades": false,
+    "made money after costs": false,
+    "unlikely to be luck": false,
+    "profit factor": false,
+    "better than random entries": false,
+    "drawdown under the account stop": true,
+    "still made money with 1.5 times the costs": false,
+    "made money in two of the three years": false,
+    "made money on the older prices too": false
+   },
+   "passed": false
+  },
+  "trend_pullback ETHUSD": {
+   "trades": 759,
+   "net": -145.53270967099974,
+   "average": -0.1917427004888007,
+   "win_rate": 0.4005270092226614,
+   "break_even": 0.5005721247185687,
+   "profit_factor": 0.6666045966832765,
+   "max_drawdown": 148.96093728249963,
+   "average_win": 0.9571846564539481,
+   "average_loss": 0.9593776818307693,
+   "account_stop_hit": "2026-08-11",
+   "by_year": {
+    "2024": {
+     "trades": 165,
+     "net": -13.82
+    },
+    "2025": {
+     "trades": 121,
+     "net": -29.47
+    },
+    "2026": {
+     "trades": 473,
+     "net": -102.25
+    }
+   },
+   "ended_by": {
+    "target": 287,
+    "stop": 429,
+    "time": 43
+   },
+   "refused": {
+    "small": 8204,
+    "rules": 1246,
+    "loss_stop": 0
+   },
+   "average_cost": 0.2419,
+   "average_minutes": 71.6,
+   "average_size": 0.1238,
+   "luck": 1.0,
+   "random_average": -0.2158121681948502,
+   "random_share_as_good": 0.256,
+   "net_with_higher_costs": -102.53753269500001,
+   "older_net": -374.1037117120003,
+   "setting": {
+    "adx_min": 25,
+    "ema": 50
+   },
+   "luck_adjusted": 1.0,
+   "marks": {
+    "enough trades": true,
+    "made money after costs": false,
+    "unlikely to be luck": false,
+    "profit factor": false,
+    "better than random entries": false,
+    "drawdown under the account stop": false,
+    "still made money with 1.5 times the costs": false,
+    "made money in two of the three years": false,
+    "made money on the older prices too": false
+   },
+   "passed": false
+  },
+  "breakout ETHUSD": {
+   "trades": 526,
+   "net": -153.7882105519998,
+   "average": -0.29237302386311753,
+   "win_rate": 0.35551330798479086,
+   "break_even": 0.5031267228098247,
+   "profit_factor": 0.5447662121966225,
+   "max_drawdown": 157.76877608699996,
+   "average_win": 0.9841405179946539,
+   "average_loss": 0.9965265115545724,
+   "account_stop_hit": "2026-07-08",
+   "by_year": {
+    "2024": {
+     "trades": 139,
+     "net": -30.32
+    },
+    "2025": {
+     "trades": 92,
+     "net": -29.01
+    },
+    "2026": {
+     "trades": 295,
+     "net": -94.46
+    }
+   },
+   "ended_by": {
+    "target": 183,
+    "stop": 335,
+    "time": 8
+   },
+   "refused": {
+    "small": 1732,
+    "rules": 1398,
+    "loss_stop": 0
+   },
+   "average_cost": 0.2762,
+   "average_minutes": 35.5,
+   "average_size": 0.1262,
+   "luck": 1.0,
+   "random_average": -0.19098039768912922,
+   "random_share_as_good": 0.994,
+   "net_with_higher_costs": -99.99077302274952,
+   "older_net": -204.5948916845005,
+   "setting": {
+    "lookback": 24,
+    "vol": 1.0
+   },
+   "luck_adjusted": 1.0,
+   "marks": {
+    "enough trades": false,
+    "made money after costs": false,
+    "unlikely to be luck": false,
+    "profit factor": false,
+    "better than random entries": false,
+    "drawdown under the account stop": false,
+    "still made money with 1.5 times the costs": false,
+    "made money in two of the three years": false,
+    "made money on the older prices too": false
+   },
+   "passed": false
+  },
+  "mean_reversion ETHUSD": {
+   "trades": 388,
+   "net": -100.58759042799974,
+   "average": -0.25924636708247356,
+   "win_rate": 0.37628865979381443,
+   "break_even": 0.509951919099923,
+   "profit_factor": 0.579758269598713,
+   "max_drawdown": 101.5875904279996,
+   "average_win": 0.9504719945376717,
+   "average_loss": 0.9890764530185941,
+   "account_stop_hit": "2026-11-29",
+   "by_year": {
+    "2024": {
+     "trades": 102,
+     "net": -46.3
+    },
+    "2025": {
+     "trades": 81,
+     "net": -21.16
+    },
+    "2026": {
+     "trades": 205,
+     "net": -33.13
+    }
+   },
+   "ended_by": {
+    "target": 135,
+    "stop": 238,
+    "time": 15
+   },
+   "refused": {
+    "small": 896,
+    "rules": 214,
+    "loss_stop": 0
+   },
+   "average_cost": 0.2396,
+   "average_minutes": 58.9,
+   "average_size": 0.1246,
+   "luck": 1.0,
+   "random_average": -0.24140675677621007,
+   "random_share_as_good": 0.642,
+   "net_with_higher_costs": -56.33760011424995,
+   "older_net": -154.5276014325004,
+   "setting": {
+    "adx_max": 20,
+    "width": 2.0
+   },
+   "luck_adjusted": 1.0,
+   "marks": {
+    "enough trades": false,
+    "made money after costs": false,
+    "unlikely to be luck": false,
+    "profit factor": false,
+    "better than random entries": false,
+    "drawdown under the account stop": false,
+    "still made money with 1.5 times the costs": false,
+    "made money in two of the three years": false,
+    "made money on the older prices too": false
+   },
+   "passed": false
+  }
+ }
+}
