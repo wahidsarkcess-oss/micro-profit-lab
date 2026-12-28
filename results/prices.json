@@ -1,0 +1,81 @@
+{
+ "made": "2026-12-28 01:24 UTC",
+ "fingerprint": "5fea43b53748d4566213d8a0c83ee18c636e12bc32e4083196e9fa9bf705ed0e",
+ "markets": {
+  "EURUSD": {
+   "minutes": 2505009,
+   "first": "2020-01-01T22:00",
+   "last": "2026-11-13T21:59",
+   "gaps_over_5_minutes": 886,
+   "longest_gap_minutes": 4321,
+   "lowest": 0.9536,
+   "highest": 1.234945,
+   "largest_1_minute_jump_pct": 1.26,
+   "bad_bars": 0,
+   "week_opens_at_utc_hour": {
+    "0": 1,
+    "21": 23,
+    "22": 326,
+    "23": 10
+   },
+   "source_spread_daytime": 2.77192982456476e-05,
+   "source_spread_21_to_23_utc": 7.222222222217727e-05,
+   "second_source": {
+    "European Central Bank, 13:10 UTC": {
+     "days": 1697,
+     "middle_gap_pct": 0.0046,
+     "worst_1_in_20_pct": 0.0594
+    },
+    "European Central Bank, 12:10 UTC": {
+     "days": 1704,
+     "middle_gap_pct": 0.0573,
+     "worst_1_in_20_pct": 0.215
+    }
+   }
+  },
+  "XAUUSD": {
+   "minutes": 2389806,
+   "first": "2020-01-01T23:00",
+   "last": "2026-11-13T21:59",
+   "gaps_over_5_minutes": 1978,
+   "longest_gap_minutes": 4576,
+   "lowest": 1451.32,
+   "highest": 5598.26,
+   "largest_1_minute_jump_pct": 2.58,
+   "bad_bars": 0,
+   "week_opens_at_utc_hour": {
+    "0": 12,
+    "1": 3,
+    "22": 25,
+    "23": 322
+   },
+   "source_spread_daytime": 0.3793968253968237,
+   "source_spread_21_to_23_utc": 0.4256285714284916,
+   "second_source": {
+    "PAX Gold on Binance, 15:00 UTC (a coin backed by gold, so it can drift)": {
+     "days": 1432,
+     "middle_gap_pct": 0.3596,
+     "worst_1_in_20_pct": 1.2456
+    }
+   }
+  },
+  "ETHUSD": {
+   "minutes": 3634904,
+   "first": "2020-01-01T00:00",
+   "last": "2026-11-30T23:59",
+   "gaps_over_5_minutes": 16,
+   "longest_gap_minutes": 355,
+   "lowest": 86.0,
+   "highest": 4956.78,
+   "largest_1_minute_jump_pct": 10.08,
+   "bad_bars": 0,
+   "second_source": {
+    "Coinbase, daily open": {
+     "days": 2524,
+     "middle_gap_pct": 0.0411,
+     "worst_1_in_20_pct": 0.171
+    }
+   }
+  }
+ }
+}

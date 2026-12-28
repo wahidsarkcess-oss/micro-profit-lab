@@ -1,0 +1,1771 @@
+{
+ "made": "2026-12-28 01:24 UTC",
+ "fingerprint": "5fea43b53748d4566213d8a0c83ee18c636e12bc32e4083196e9fa9bf705ed0e",
+ "tries": 36,
+ "pairs": {
+  "trend_pullback EURUSD": {
+   "picked": {
+    "adx_min": 25,
+    "ema": 20
+   },
+   "tries": [
+    {
+     "setting": {
+      "adx_min": 20,
+      "ema": 20
+     },
+     "trades": 3577,
+     "net": -354.74789937075724,
+     "average": -0.09917469929291509,
+     "win_rate": 0.4509365389991613,
+     "break_even": 0.5028872292453678,
+     "profit_factor": 0.8118526213152393,
+     "max_drawdown": 359.8378993707554,
+     "average_win": 0.948996237020326,
+     "average_loss": 0.9600197707151442,
+     "account_stop_hit": "2021-08-20",
+     "by_year": {
+      "2020": {
+       "trades": 943,
+       "net": -72.63
+      },
+      "2021": {
+       "trades": 1101,
+       "net": -97.43
+      },
+      "2022": {
+       "trades": 612,
+       "net": -63.39
+      },
+      "2023": {
+       "trades": 921,
+       "net": -121.29
+      }
+     },
+     "ended_by": {
+      "target": 1488,
+      "stop": 1814,
+      "time": 275
+     },
+     "refused": {
+      "small": 5294,
+      "rules": 9511,
+      "loss_stop": 0
+     },
+     "average_cost": 0.0972,
+     "average_minutes": 55.9,
+     "average_size": 1142.5776
+    },
+    {
+     "setting": {
+      "adx_min": 20,
+      "ema": 50
+     },
+     "trades": 2275,
+     "net": -243.5485872339566,
+     "average": -0.10705432405888202,
+     "win_rate": 0.44747252747252747,
+     "break_even": 0.5032246554796109,
+     "profit_factor": 0.7994855567408411,
+     "max_drawdown": 250.95171383134846,
+     "average_win": 0.9538998889870471,
+     "average_loss": 0.9662837503761103,
+     "account_stop_hit": "2021-10-26",
+     "by_year": {
+      "2020": {
+       "trades": 589,
+       "net": -55.92
+      },
+      "2021": {
+       "trades": 711,
+       "net": -77.51
+      },
+      "2022": {
+       "trades": 377,
+       "net": -36.34
+      },
+      "2023": {
+       "trades": 598,
+       "net": -73.78
+      }
+     },
+     "ended_by": {
+      "target": 946,
+      "stop": 1177,
+      "time": 152
+     },
+     "refused": {
+      "small": 2868,
+      "rules": 4422,
+      "loss_stop": 0
+     },
+     "average_cost": 0.0967,
+     "average_minutes": 53.3,
+     "average_size": 1136.7033
+    },
+    {
+     "setting": {
+      "adx_min": 25,
+      "ema": 20
+     },
+     "trades": 2354,
+     "net": -185.58895894752482,
+     "average": -0.07883982962936484,
+     "win_rate": 0.461767204757859,
+     "break_even": 0.5031740150513722,
+     "profit_factor": 0.8471084740879811,
+     "max_drawdown": 199.06822003050934,
+     "average_win": 0.9459718276084547,
+     "average_loss": 0.9580586705271628,
+     "account_stop_hit": "2022-05-20",
+     "by_year": {
+      "2020": {
+       "trades": 649,
+       "net": -15.95
+      },
+      "2021": {
+       "trades": 744,
+       "net": -41.55
+      },
+      "2022": {
+       "trades": 405,
+       "net": -54.28
+      },
+      "2023": {
+       "trades": 556,
+       "net": -73.81
+      }
+     },
+     "ended_by": {
+      "target": 996,
+      "stop": 1166,
+      "time": 192
+     },
+     "refused": {
+      "small": 3649,
+      "rules": 6271,
+      "loss_stop": 0
+     },
+     "average_cost": 0.0956,
+     "average_minutes": 57.6,
+     "average_size": 1127.0178
+    },
+    {
+     "setting": {
+      "adx_min": 25,
+      "ema": 50
+     },
+     "trades": 1400,
+     "net": -140.01894537522787,
+     "average": -0.10001353241087706,
+     "win_rate": 0.4514285714285714,
+     "break_even": 0.503416605673421,
+     "profit_factor": 0.8117466666293219,
+     "max_drawdown": 150.1822977668619,
+     "average_win": 0.9553171248844613,
+     "average_loss": 0.9684627191434991,
+     "account_stop_hit": "2022-03-28",
+     "by_year": {
+      "2020": {
+       "trades": 376,
+       "net": -28.89
+      },
+      "2021": {
+       "trades": 462,
+       "net": -47.35
+      },
+      "2022": {
+       "trades": 220,
+       "net": -27.58
+      },
+      "2023": {
+       "trades": 342,
+       "net": -36.19
+      }
+     },
+     "ended_by": {
+      "target": 587,
+      "stop": 725,
+      "time": 88
+     },
+     "refused": {
+      "small": 1784,
+      "rules": 2594,
+      "loss_stop": 0
+     },
+     "average_cost": 0.0959,
+     "average_minutes": 54.0,
+     "average_size": 1130.0
+    }
+   ]
+  },
+  "breakout EURUSD": {
+   "picked": {
+    "lookback": 12,
+    "vol": 1.25
+   },
+   "tries": [
+    {
+     "setting": {
+      "lookback": 12,
+      "vol": 1.0
+     },
+     "trades": 2610,
+     "net": -330.8111282662845,
+     "average": -0.12674755872271437,
+     "win_rate": 0.4386973180076628,
+     "break_even": 0.503018918561424,
+     "profit_factor": 0.7721886245729845,
+     "max_drawdown": 333.4311282662831,
+     "average_win": 0.979315475072247,
+     "average_loss": 0.9912132062962506,
+     "account_stop_hit": "2021-03-30",
+     "by_year": {
+      "2020": {
+       "trades": 638,
+       "net": -70.7
+      },
+      "2021": {
+       "trades": 827,
+       "net": -130.02
+      },
+      "2022": {
+       "trades": 443,
+       "net": -34.61
+      },
+      "2023": {
+       "trades": 702,
+       "net": -95.47
+      }
+     },
+     "ended_by": {
+      "target": 1107,
+      "stop": 1429,
+      "time": 74
+     },
+     "refused": {
+      "small": 1066,
+      "rules": 1615,
+      "loss_stop": 0
+     },
+     "average_cost": 0.0995,
+     "average_minutes": 47.6,
+     "average_size": 1168.5824
+    },
+    {
+     "setting": {
+      "lookback": 12,
+      "vol": 1.25
+     },
+     "trades": 1670,
+     "net": -190.6191056946828,
+     "average": -0.1141431770626843,
+     "win_rate": 0.4437125748502994,
+     "break_even": 0.5015630187446318,
+     "profit_factor": 0.7926605485225735,
+     "max_drawdown": 193.82850564065546,
+     "average_win": 0.9834527926862662,
+     "average_loss": 0.9896206943758945,
+     "account_stop_hit": "2021-09-02",
+     "by_year": {
+      "2020": {
+       "trades": 398,
+       "net": -52.2
+      },
+      "2021": {
+       "trades": 524,
+       "net": -58.16
+      },
+      "2022": {
+       "trades": 277,
+       "net": -21.82
+      },
+      "2023": {
+       "trades": 471,
+       "net": -58.44
+      }
+     },
+     "ended_by": {
+      "target": 719,
+      "stop": 909,
+      "time": 42
+     },
+     "refused": {
+      "small": 544,
+      "rules": 658,
+      "loss_stop": 0
+     },
+     "average_cost": 0.0996,
+     "average_minutes": 45.0,
+     "average_size": 1175.4491
+    },
+    {
+     "setting": {
+      "lookback": 24,
+      "vol": 1.0
+     },
+     "trades": 2063,
+     "net": -273.31986680164016,
+     "average": -0.13248660533283577,
+     "win_rate": 0.43722733882695103,
+     "break_even": 0.5044278134004893,
+     "profit_factor": 0.7632770722885612,
+     "max_drawdown": 278.37753939859977,
+     "average_win": 0.9770269795950774,
+     "average_loss": 0.9944859624430663,
+     "account_stop_hit": "2021-07-23",
+     "by_year": {
+      "2020": {
+       "trades": 491,
+       "net": -53.33
+      },
+      "2021": {
+       "trades": 656,
+       "net": -98.72
+      },
+      "2022": {
+       "trades": 351,
+       "net": -31.72
+      },
+      "2023": {
+       "trades": 565,
+       "net": -89.55
+      }
+     },
+     "ended_by": {
+      "target": 869,
+      "stop": 1137,
+      "time": 57
+     },
+     "refused": {
+      "small": 877,
+      "rules": 1250,
+      "loss_stop": 0
+     },
+     "average_cost": 0.0979,
+     "average_minutes": 48.5,
+     "average_size": 1153.175
+    },
+    {
+     "setting": {
+      "lookback": 24,
+      "vol": 1.25
+     },
+     "trades": 1395,
+     "net": -161.87945583809358,
+     "average": -0.11604262067246851,
+     "win_rate": 0.443010752688172,
+     "break_even": 0.5018240618493452,
+     "profit_factor": 0.7895846962688845,
+     "max_drawdown": 168.93712843505344,
+     "average_win": 0.9829346833816969,
+     "average_loss": 0.9901326771788705,
+     "account_stop_hit": "2021-12-16",
+     "by_year": {
+      "2020": {
+       "trades": 334,
+       "net": -39.56
+      },
+      "2021": {
+       "trades": 430,
+       "net": -56.11
+      },
+      "2022": {
+       "trades": 239,
+       "net": -7.82
+      },
+      "2023": {
+       "trades": 392,
+       "net": -58.39
+      }
+     },
+     "ended_by": {
+      "target": 599,
+      "stop": 761,
+      "time": 35
+     },
+     "refused": {
+      "small": 479,
+      "rules": 577,
+      "loss_stop": 0
+     },
+     "average_cost": 0.0976,
+     "average_minutes": 46.0,
+     "average_size": 1152.6882
+    }
+   ]
+  },
+  "mean_reversion EURUSD": {
+   "picked": {
+    "adx_max": 25,
+    "width": 2.0
+   },
+   "tries": [
+    {
+     "setting": {
+      "adx_max": 20,
+      "width": 2.0
+     },
+     "trades": 592,
+     "net": -30.16399112779444,
+     "average": -0.050952687715868986,
+     "win_rate": 0.47635135135135137,
+     "break_even": 0.5023635142580241,
+     "profit_factor": 0.9011177390045519,
+     "max_drawdown": 45.486357154671076,
+     "average_win": 0.9747715537922086,
+     "average_loss": 0.9840308687006365,
+     "account_stop_hit": null,
+     "by_year": {
+      "2020": {
+       "trades": 148,
+       "net": -1.18
+      },
+      "2021": {
+       "trades": 189,
+       "net": -13.67
+      },
+      "2022": {
+       "trades": 91,
+       "net": -13.04
+      },
+      "2023": {
+       "trades": 164,
+       "net": -2.28
+      }
+     },
+     "ended_by": {
+      "target": 271,
+      "stop": 300,
+      "time": 21
+     },
+     "refused": {
+      "small": 173,
+      "rules": 739,
+      "loss_stop": 0
+     },
+     "average_cost": 0.1074,
+     "average_minutes": 49.8,
+     "average_size": 1250.0
+    },
+    {
+     "setting": {
+      "adx_max": 20,
+      "width": 2.5
+     },
+     "trades": 446,
+     "net": -57.18587933988328,
+     "average": -0.12821946040332574,
+     "win_rate": 0.43946188340807174,
+     "break_even": 0.505001781387467,
+     "profit_factor": 0.768469771187736,
+     "max_drawdown": 70.18587933988172,
+     "average_win": 0.9683933977294251,
+     "average_loss": 0.9879639411794026,
+     "account_stop_hit": null,
+     "by_year": {
+      "2020": {
+       "trades": 109,
+       "net": -22.02
+      },
+      "2021": {
+       "trades": 134,
+       "net": -8.97
+      },
+      "2022": {
+       "trades": 83,
+       "net": -22.88
+      },
+      "2023": {
+       "trades": 120,
+       "net": -3.32
+      }
+     },
+     "ended_by": {
+      "target": 186,
+      "stop": 244,
+      "time": 16
+     },
+     "refused": {
+      "small": 142,
+      "rules": 478,
+      "loss_stop": 0
+     },
+     "average_cost": 0.1066,
+     "average_minutes": 45.0,
+     "average_size": 1239.9103
+    },
+    {
+     "setting": {
+      "adx_max": 25,
+      "width": 2.0
+     },
+     "trades": 1081,
+     "net": -49.855224717137105,
+     "average": -0.046119541828988996,
+     "win_rate": 0.4791859389454209,
+     "break_even": 0.5027207804107311,
+     "profit_factor": 0.910111995611383,
+     "max_drawdown": 71.81159331735762,
+     "average_win": 0.9744824413769225,
+     "average_loss": 0.9851458780646235,
+     "account_stop_hit": null,
+     "by_year": {
+      "2020": {
+       "trades": 255,
+       "net": -15.71
+      },
+      "2021": {
+       "trades": 338,
+       "net": -34.92
+      },
+      "2022": {
+       "trades": 177,
+       "net": -16.83
+      },
+      "2023": {
+       "trades": 311,
+       "net": 17.61
+      }
+     },
+     "ended_by": {
+      "target": 498,
+      "stop": 543,
+      "time": 40
+     },
+     "refused": {
+      "small": 411,
+      "rules": 1092,
+      "loss_stop": 0
+     },
+     "average_cost": 0.1037,
+     "average_minutes": 52.1,
+     "average_size": 1209.9907
+    },
+    {
+     "setting": {
+      "adx_max": 25,
+      "width": 2.5
+     },
+     "trades": 718,
+     "net": -86.06525550983557,
+     "average": -0.11986804388556485,
+     "win_rate": 0.4387186629526462,
+     "break_even": 0.5000166766303645,
+     "profit_factor": 0.7815855785274308,
+     "max_drawdown": 97.06525550983415,
+     "average_win": 0.9777155792163507,
+     "average_loss": 0.9777808013969878,
+     "account_stop_hit": null,
+     "by_year": {
+      "2020": {
+       "trades": 177,
+       "net": -32.83
+      },
+      "2021": {
+       "trades": 220,
+       "net": -20.68
+      },
+      "2022": {
+       "trades": 125,
+       "net": -34.88
+      },
+      "2023": {
+       "trades": 196,
+       "net": 2.32
+      }
+     },
+     "ended_by": {
+      "target": 303,
+      "stop": 389,
+      "time": 26
+     },
+     "refused": {
+      "small": 272,
+      "rules": 689,
+      "loss_stop": 0
+     },
+     "average_cost": 0.103,
+     "average_minutes": 46.3,
+     "average_size": 1204.7354
+    }
+   ]
+  },
+  "trend_pullback XAUUSD": {
+   "picked": {
+    "adx_min": 20,
+    "ema": 50
+   },
+   "tries": [
+    {
+     "setting": {
+      "adx_min": 20,
+      "ema": 20
+     },
+     "trades": 5350,
+     "net": -935.5392481386436,
+     "average": -0.1748671491847932,
+     "win_rate": 0.4138317757009346,
+     "break_even": 0.5053380749423598,
+     "profit_factor": 0.6910795220510467,
+     "max_drawdown": 937.5392481386458,
+     "average_win": 0.9452914319797173,
+     "average_loss": 0.9656933923921358,
+     "account_stop_hit": "2020-06-12",
+     "by_year": {
+      "2020": {
+       "trades": 1243,
+       "net": -198.73
+      },
+      "2021": {
+       "trades": 1471,
+       "net": -203.31
+      },
+      "2022": {
+       "trades": 1464,
+       "net": -214.66
+      },
+      "2023": {
+       "trades": 1172,
+       "net": -318.84
+      }
+     },
+     "ended_by": {
+      "target": 2023,
+      "stop": 2929,
+      "time": 398
+     },
+     "refused": {
+      "small": 36,
+      "rules": 8982,
+      "loss_stop": 0
+     },
+     "average_cost": 0.1659,
+     "average_minutes": 51.4,
+     "average_size": 0.3715
+    },
+    {
+     "setting": {
+      "adx_min": 20,
+      "ema": 50
+     },
+     "trades": 3339,
+     "net": -521.2023963808576,
+     "average": -0.15609535680768422,
+     "win_rate": 0.42377957472297095,
+     "break_even": 0.50516597873109,
+     "profit_factor": 0.7204051827737067,
+     "max_drawdown": 522.9946784915796,
+     "average_win": 0.9490687548112599,
+     "average_loss": 0.9688849711220324,
+     "account_stop_hit": "2020-09-17",
+     "by_year": {
+      "2020": {
+       "trades": 770,
+       "net": -132.87
+      },
+      "2021": {
+       "trades": 887,
+       "net": -86.55
+      },
+      "2022": {
+       "trades": 939,
+       "net": -100.33
+      },
+      "2023": {
+       "trades": 743,
+       "net": -201.45
+      }
+     },
+     "ended_by": {
+      "target": 1300,
+      "stop": 1807,
+      "time": 232
+     },
+     "refused": {
+      "small": 23,
+      "rules": 4475,
+      "loss_stop": 0
+     },
+     "average_cost": 0.1674,
+     "average_minutes": 50.2,
+     "average_size": 0.3747
+    },
+    {
+     "setting": {
+      "adx_min": 25,
+      "ema": 20
+     },
+     "trades": 3592,
+     "net": -572.7132329158369,
+     "average": -0.1594413231948321,
+     "win_rate": 0.4217706013363029,
+     "break_even": 0.5058062489020566,
+     "profit_factor": 0.7126711781998513,
+     "max_drawdown": 575.2972757007726,
+     "average_win": 0.9376366800531938,
+     "average_loss": 0.95966913971903,
+     "account_stop_hit": "2020-10-13",
+     "by_year": {
+      "2020": {
+       "trades": 821,
+       "net": -106.2
+      },
+      "2021": {
+       "trades": 991,
+       "net": -137.3
+      },
+      "2022": {
+       "trades": 971,
+       "net": -119.72
+      },
+      "2023": {
+       "trades": 809,
+       "net": -209.49
+      }
+     },
+     "ended_by": {
+      "target": 1364,
+      "stop": 1928,
+      "time": 300
+     },
+     "refused": {
+      "small": 32,
+      "rules": 6143,
+      "loss_stop": 0
+     },
+     "average_cost": 0.1623,
+     "average_minutes": 53.0,
+     "average_size": 0.3628
+    },
+    {
+     "setting": {
+      "adx_min": 25,
+      "ema": 50
+     },
+     "trades": 2034,
+     "net": -333.24222140662465,
+     "average": -0.16383590039657062,
+     "win_rate": 0.4223205506391347,
+     "break_even": 0.5084734947906233,
+     "profit_factor": 0.7066980934537561,
+     "max_drawdown": 336.0345035173472,
+     "average_win": 0.9347293739394108,
+     "average_loss": 0.9669572371238966,
+     "account_stop_hit": "2021-07-01",
+     "by_year": {
+      "2020": {
+       "trades": 465,
+       "net": -71.87
+      },
+      "2021": {
+       "trades": 526,
+       "net": -63.59
+      },
+      "2022": {
+       "trades": 571,
+       "net": -51.86
+      },
+      "2023": {
+       "trades": 472,
+       "net": -145.92
+      }
+     },
+     "ended_by": {
+      "target": 768,
+      "stop": 1102,
+      "time": 164
+     },
+     "refused": {
+      "small": 16,
+      "rules": 2835,
+      "loss_stop": 0
+     },
+     "average_cost": 0.1645,
+     "average_minutes": 51.0,
+     "average_size": 0.3681
+    }
+   ]
+  },
+  "breakout XAUUSD": {
+   "picked": {
+    "lookback": 12,
+    "vol": 1.25
+   },
+   "tries": [
+    {
+     "setting": {
+      "lookback": 12,
+      "vol": 1.0
+     },
+     "trades": 3144,
+     "net": -582.7893928686665,
+     "average": -0.18536558297349442,
+     "win_rate": 0.40935114503816794,
+     "break_even": 0.5028365471598206,
+     "profit_factor": 0.6852341569832664,
+     "max_drawdown": 585.789392868667,
+     "average_win": 0.9857902001524393,
+     "average_loss": 0.9970389770946988,
+     "account_stop_hit": "2021-01-13",
+     "by_year": {
+      "2020": {
+       "trades": 700,
+       "net": -96.61
+      },
+      "2021": {
+       "trades": 831,
+       "net": -211.5
+      },
+      "2022": {
+       "trades": 857,
+       "net": -129.86
+      },
+      "2023": {
+       "trades": 756,
+       "net": -144.82
+      }
+     },
+     "ended_by": {
+      "target": 1258,
+      "stop": 1831,
+      "time": 55
+     },
+     "refused": {
+      "small": 12,
+      "rules": 1410,
+      "loss_stop": 0
+     },
+     "average_cost": 0.1733,
+     "average_minutes": 34.7,
+     "average_size": 0.3865
+    },
+    {
+     "setting": {
+      "lookback": 12,
+      "vol": 1.25
+     },
+     "trades": 1830,
+     "net": -282.8904221123822,
+     "average": -0.15458493011605587,
+     "win_rate": 0.42295081967213116,
+     "break_even": 0.5010252600555676,
+     "profit_factor": 0.7299548203791354,
+     "max_drawdown": 284.8904221123826,
+     "average_win": 0.9879542514191525,
+     "average_loss": 0.9920142165822029,
+     "account_stop_hit": "2021-06-04",
+     "by_year": {
+      "2020": {
+       "trades": 401,
+       "net": -63.21
+      },
+      "2021": {
+       "trades": 503,
+       "net": -116.89
+      },
+      "2022": {
+       "trades": 481,
+       "net": -39.64
+      },
+      "2023": {
+       "trades": 445,
+       "net": -63.15
+      }
+     },
+     "ended_by": {
+      "target": 761,
+      "stop": 1039,
+      "time": 30
+     },
+     "refused": {
+      "small": 7,
+      "rules": 594,
+      "loss_stop": 0
+     },
+     "average_cost": 0.1656,
+     "average_minutes": 31.2,
+     "average_size": 0.3687
+    },
+    {
+     "setting": {
+      "lookback": 24,
+      "vol": 1.0
+     },
+     "trades": 2515,
+     "net": -477.26329689215464,
+     "average": -0.18976671844618476,
+     "win_rate": 0.40755467196819084,
+     "break_even": 0.5031399446939806,
+     "profit_factor": 0.6793332671758084,
+     "max_drawdown": 483.2632968921538,
+     "average_win": 0.9864229031694087,
+     "average_loss": 0.9988904514367778,
+     "account_stop_hit": "2021-04-01",
+     "by_year": {
+      "2020": {
+       "trades": 545,
+       "net": -59.22
+      },
+      "2021": {
+       "trades": 676,
+       "net": -179.85
+      },
+      "2022": {
+       "trades": 659,
+       "net": -107.38
+      },
+      "2023": {
+       "trades": 635,
+       "net": -130.81
+      }
+     },
+     "ended_by": {
+      "target": 1004,
+      "stop": 1469,
+      "time": 42
+     },
+     "refused": {
+      "small": 8,
+      "rules": 1092,
+      "loss_stop": 0
+     },
+     "average_cost": 0.1704,
+     "average_minutes": 34.8,
+     "average_size": 0.3798
+    },
+    {
+     "setting": {
+      "lookback": 24,
+      "vol": 1.25
+     },
+     "trades": 1560,
+     "net": -252.2138947887717,
+     "average": -0.16167557358254597,
+     "win_rate": 0.4198717948717949,
+     "break_even": 0.5013823837706256,
+     "profit_factor": 0.7197659010750773,
+     "max_drawdown": 254.21389478877194,
+     "average_win": 0.9890038851553714,
+     "average_loss": 0.9944877785254583,
+     "account_stop_hit": "2021-08-02",
+     "by_year": {
+      "2020": {
+       "trades": 335,
+       "net": -45.21
+      },
+      "2021": {
+       "trades": 428,
+       "net": -103.25
+      },
+      "2022": {
+       "trades": 397,
+       "net": -35.26
+      },
+      "2023": {
+       "trades": 400,
+       "net": -68.5
+      }
+     },
+     "ended_by": {
+      "target": 645,
+      "stop": 892,
+      "time": 23
+     },
+     "refused": {
+      "small": 6,
+      "rules": 524,
+      "loss_stop": 0
+     },
+     "average_cost": 0.1633,
+     "average_minutes": 30.8,
+     "average_size": 0.3634
+    }
+   ]
+  },
+  "mean_reversion XAUUSD": {
+   "picked": {
+    "adx_max": 20,
+    "width": 2.0
+   },
+   "tries": [
+    {
+     "setting": {
+      "adx_max": 20,
+      "width": 2.0
+     },
+     "trades": 789,
+     "net": -105.76627429194153,
+     "average": -0.1340510447299639,
+     "win_rate": 0.43599493029150826,
+     "break_even": 0.5037664814917527,
+     "profit_factor": 0.7614743157255676,
+     "max_drawdown": 111.73547829308443,
+     "average_win": 0.9815419657358603,
+     "average_loss": 0.9964420460788257,
+     "account_stop_hit": "2023-10-27",
+     "by_year": {
+      "2020": {
+       "trades": 188,
+       "net": -17.0
+      },
+      "2021": {
+       "trades": 189,
+       "net": -19.43
+      },
+      "2022": {
+       "trades": 203,
+       "net": -15.81
+      },
+      "2023": {
+       "trades": 209,
+       "net": -53.53
+      }
+     },
+     "ended_by": {
+      "target": 332,
+      "stop": 430,
+      "time": 27
+     },
+     "refused": {
+      "small": 4,
+      "rules": 631,
+      "loss_stop": 0
+     },
+     "average_cost": 0.1843,
+     "average_minutes": 42.5,
+     "average_size": 0.4117
+    },
+    {
+     "setting": {
+      "adx_max": 20,
+      "width": 2.5
+     },
+     "trades": 575,
+     "net": -96.71785051382659,
+     "average": -0.1682049574153506,
+     "win_rate": 0.4156521739130435,
+     "break_even": 0.5011042895945553,
+     "profit_factor": 0.7081744809772762,
+     "max_drawdown": 101.56001577660203,
+     "average_win": 0.9820322300294416,
+     "average_loss": 0.9863796234847116,
+     "account_stop_hit": "2023-11-13",
+     "by_year": {
+      "2020": {
+       "trades": 131,
+       "net": -21.14
+      },
+      "2021": {
+       "trades": 140,
+       "net": -16.57
+      },
+      "2022": {
+       "trades": 140,
+       "net": -23.35
+      },
+      "2023": {
+       "trades": 164,
+       "net": -35.65
+      }
+     },
+     "ended_by": {
+      "target": 231,
+      "stop": 329,
+      "time": 15
+     },
+     "refused": {
+      "small": 3,
+      "rules": 457,
+      "loss_stop": 0
+     },
+     "average_cost": 0.1848,
+     "average_minutes": 34.5,
+     "average_size": 0.4084
+    },
+    {
+     "setting": {
+      "adx_max": 25,
+      "width": 2.0
+     },
+     "trades": 1475,
+     "net": -221.7269859425876,
+     "average": -0.15032338030005937,
+     "win_rate": 0.4250847457627119,
+     "break_even": 0.5014041062090395,
+     "profit_factor": 0.7352457111441264,
+     "max_drawdown": 228.34383736462476,
+     "average_win": 0.9820656216203011,
+     "average_loss": 0.9875968522388163,
+     "account_stop_hit": "2021-10-12",
+     "by_year": {
+      "2020": {
+       "trades": 353,
+       "net": -47.77
+      },
+      "2021": {
+       "trades": 361,
+       "net": -50.37
+      },
+      "2022": {
+       "trades": 382,
+       "net": -39.28
+      },
+      "2023": {
+       "trades": 379,
+       "net": -84.31
+      }
+     },
+     "ended_by": {
+      "target": 606,
+      "stop": 817,
+      "time": 52
+     },
+     "refused": {
+      "small": 5,
+      "rules": 977,
+      "loss_stop": 0
+     },
+     "average_cost": 0.176,
+     "average_minutes": 43.4,
+     "average_size": 0.3924
+    },
+    {
+     "setting": {
+      "adx_max": 25,
+      "width": 2.5
+     },
+     "trades": 1010,
+     "net": -173.0742849970837,
+     "average": -0.17136067821493436,
+     "win_rate": 0.4158415841584158,
+     "break_even": 0.5028291369069959,
+     "profit_factor": 0.7038538850410627,
+     "max_drawdown": 179.56409768075338,
+     "average_win": 0.9793991622521213,
+     "average_loss": 0.9905456493948723,
+     "account_stop_hit": "2022-03-10",
+     "by_year": {
+      "2020": {
+       "trades": 235,
+       "net": -52.5
+      },
+      "2021": {
+       "trades": 251,
+       "net": -29.87
+      },
+      "2022": {
+       "trades": 244,
+       "net": -32.67
+      },
+      "2023": {
+       "trades": 280,
+       "net": -58.04
+      }
+     },
+     "ended_by": {
+      "target": 404,
+      "stop": 576,
+      "time": 30
+     },
+     "refused": {
+      "small": 4,
+      "rules": 654,
+      "loss_stop": 0
+     },
+     "average_cost": 0.1767,
+     "average_minutes": 36.2,
+     "average_size": 0.39
+    }
+   ]
+  },
+  "trend_pullback ETHUSD": {
+   "picked": {
+    "adx_min": 25,
+    "ema": 50
+   },
+   "tries": [
+    {
+     "setting": {
+      "adx_min": 20,
+      "ema": 20
+     },
+     "trades": 5866,
+     "net": -1086.7749856560017,
+     "average": -0.18526678923559525,
+     "win_rate": 0.4062393453801568,
+     "break_even": 0.5017249934534819,
+     "profit_factor": 0.6794757089439271,
+     "max_drawdown": 1092.8744671805005,
+     "average_win": 0.9667820503069658,
+     "average_loss": 0.9734759148830037,
+     "account_stop_hit": "2020-05-12",
+     "by_year": {
+      "2020": {
+       "trades": 2763,
+       "net": -403.99
+      },
+      "2021": {
+       "trades": 76,
+       "net": 3.81
+      },
+      "2022": {
+       "trades": 1014,
+       "net": -157.9
+      },
+      "2023": {
+       "trades": 2013,
+       "net": -528.69
+      }
+     },
+     "ended_by": {
+      "target": 2274,
+      "stop": 3339,
+      "time": 253
+     },
+     "refused": {
+      "small": 19197,
+      "rules": 1206,
+      "loss_stop": 0
+     },
+     "average_cost": 0.189,
+     "average_minutes": 66.5,
+     "average_size": 0.3785
+    },
+    {
+     "setting": {
+      "adx_min": 20,
+      "ema": 50
+     },
+     "trades": 3584,
+     "net": -661.6085624140005,
+     "average": -0.18460060335212067,
+     "win_rate": 0.4048549107142857,
+     "break_even": 0.5002101165771359,
+     "profit_factor": 0.6796910434375741,
+     "max_drawdown": 661.6085624140001,
+     "average_win": 0.9675561307250174,
+     "average_loss": 0.9683696709310833,
+     "account_stop_hit": "2020-06-19",
+     "by_year": {
+      "2020": {
+       "trades": 1645,
+       "net": -243.56
+      },
+      "2021": {
+       "trades": 47,
+       "net": -8.12
+      },
+      "2022": {
+       "trades": 639,
+       "net": -68.19
+      },
+      "2023": {
+       "trades": 1253,
+       "net": -341.73
+      }
+     },
+     "ended_by": {
+      "target": 1387,
+      "stop": 2031,
+      "time": 166
+     },
+     "refused": {
+      "small": 10163,
+      "rules": 662,
+      "loss_stop": 0
+     },
+     "average_cost": 0.1907,
+     "average_minutes": 70.5,
+     "average_size": 0.3785
+    },
+    {
+     "setting": {
+      "adx_min": 25,
+      "ema": 20
+     },
+     "trades": 4171,
+     "net": -736.3321960680014,
+     "average": -0.17653612948165942,
+     "win_rate": 0.4094941261088468,
+     "break_even": 0.500525560838612,
+     "profit_factor": 0.692006958415914,
+     "max_drawdown": 746.1006698055005,
+     "average_win": 0.9686245693735364,
+     "average_loss": 0.9706629965724731,
+     "account_stop_hit": "2020-06-21",
+     "by_year": {
+      "2020": {
+       "trades": 1958,
+       "net": -265.64
+      },
+      "2021": {
+       "trades": 43,
+       "net": 6.81
+      },
+      "2022": {
+       "trades": 722,
+       "net": -95.46
+      },
+      "2023": {
+       "trades": 1448,
+       "net": -382.03
+      }
+     },
+     "ended_by": {
+      "target": 1634,
+      "stop": 2352,
+      "time": 185
+     },
+     "refused": {
+      "small": 13525,
+      "rules": 964,
+      "loss_stop": 0
+     },
+     "average_cost": 0.1864,
+     "average_minutes": 67.5,
+     "average_size": 0.3723
+    },
+    {
+     "setting": {
+      "adx_min": 25,
+      "ema": 50
+     },
+     "trades": 2433,
+     "net": -374.1037117120003,
+     "average": -0.15376231471927673,
+     "win_rate": 0.42005754212905877,
+     "break_even": 0.4994703248458188,
+     "profit_factor": 0.7258452220317503,
+     "max_drawdown": 377.56764041500065,
+     "average_win": 0.9691462608972604,
+     "average_loss": 0.9670951030113398,
+     "account_stop_hit": "2020-10-01",
+     "by_year": {
+      "2020": {
+       "trades": 1113,
+       "net": -129.33
+      },
+      "2021": {
+       "trades": 23,
+       "net": -0.12
+      },
+      "2022": {
+       "trades": 442,
+       "net": -31.46
+      },
+      "2023": {
+       "trades": 855,
+       "net": -213.19
+      }
+     },
+     "ended_by": {
+      "target": 979,
+      "stop": 1341,
+      "time": 113
+     },
+     "refused": {
+      "small": 6609,
+      "rules": 488,
+      "loss_stop": 0
+     },
+     "average_cost": 0.1875,
+     "average_minutes": 72.7,
+     "average_size": 0.3723
+    }
+   ]
+  },
+  "breakout ETHUSD": {
+   "picked": {
+    "lookback": 24,
+    "vol": 1.0
+   },
+   "tries": [
+    {
+     "setting": {
+      "lookback": 12,
+      "vol": 1.0
+     },
+     "trades": 1659,
+     "net": -266.05800383500036,
+     "average": -0.1603725158740207,
+     "win_rate": 0.41711874623267026,
+     "break_even": 0.49781762046023426,
+     "profit_factor": 0.7218896679500671,
+     "max_drawdown": 268.0580038350005,
+     "average_win": 0.9979848220346821,
+     "average_loss": 0.9893107556184079,
+     "account_stop_hit": "2020-08-27",
+     "by_year": {
+      "2020": {
+       "trades": 884,
+       "net": -122.41
+      },
+      "2021": {
+       "trades": 51,
+       "net": 1.76
+      },
+      "2022": {
+       "trades": 272,
+       "net": -24.56
+      },
+      "2023": {
+       "trades": 452,
+       "net": -120.84
+      }
+     },
+     "ended_by": {
+      "target": 690,
+      "stop": 952,
+      "time": 17
+     },
+     "refused": {
+      "small": 2275,
+      "rules": 1443,
+      "loss_stop": 0
+     },
+     "average_cost": 0.2043,
+     "average_minutes": 37.0,
+     "average_size": 0.4349
+    },
+    {
+     "setting": {
+      "lookback": 12,
+      "vol": 1.25
+     },
+     "trades": 503,
+     "net": -89.28940674199987,
+     "average": -0.17751373109741525,
+     "win_rate": 0.4095427435387674,
+     "break_even": 0.4985559481238997,
+     "profit_factor": 0.6976206910801452,
+     "max_drawdown": 91.28940674199994,
+     "average_win": 1.0000000000000009,
+     "average_loss": 0.9942404267407409,
+     "account_stop_hit": null,
+     "by_year": {
+      "2020": {
+       "trades": 237,
+       "net": -35.1
+      },
+      "2021": {
+       "trades": 14,
+       "net": 4.76
+      },
+      "2022": {
+       "trades": 86,
+       "net": -23.05
+      },
+      "2023": {
+       "trades": 166,
+       "net": -35.9
+      }
+     },
+     "ended_by": {
+      "target": 206,
+      "stop": 293,
+      "time": 4
+     },
+     "refused": {
+      "small": 631,
+      "rules": 839,
+      "loss_stop": 0
+     },
+     "average_cost": 0.22,
+     "average_minutes": 28.9,
+     "average_size": 0.4054
+    },
+    {
+     "setting": {
+      "lookback": 24,
+      "vol": 1.0
+     },
+     "trades": 1290,
+     "net": -204.5948916845005,
+     "average": -0.15860069122829498,
+     "win_rate": 0.4193798449612403,
+     "break_even": 0.498978956264401,
+     "profit_factor": 0.7252524164858698,
+     "max_drawdown": 205.59489168450054,
+     "average_win": 0.9982810430351196,
+     "average_loss": 0.9942121975520696,
+     "account_stop_hit": "2022-11-15",
+     "by_year": {
+      "2020": {
+       "trades": 701,
+       "net": -95.06
+      },
+      "2021": {
+       "trades": 41,
+       "net": 5.0
+      },
+      "2022": {
+       "trades": 205,
+       "net": -17.94
+      },
+      "2023": {
+       "trades": 343,
+       "net": -96.59
+      }
+     },
+     "ended_by": {
+      "target": 540,
+      "stop": 741,
+      "time": 9
+     },
+     "refused": {
+      "small": 1818,
+      "rules": 1311,
+      "loss_stop": 0
+     },
+     "average_cost": 0.2046,
+     "average_minutes": 33.1,
+     "average_size": 0.4334
+    },
+    {
+     "setting": {
+      "lookback": 24,
+      "vol": 1.25
+     },
+     "trades": 469,
+     "net": -89.95675150050022,
+     "average": -0.19180544029957403,
+     "win_rate": 0.40298507462686567,
+     "break_even": 0.4990667896069783,
+     "profit_factor": 0.6775243796157452,
+     "max_drawdown": 95.9567515005002,
+     "average_win": 1.0,
+     "average_loss": 0.9962741125017865,
+     "account_stop_hit": null,
+     "by_year": {
+      "2020": {
+       "trades": 221,
+       "net": -35.1
+      },
+      "2021": {
+       "trades": 15,
+       "net": 3.0
+      },
+      "2022": {
+       "trades": 79,
+       "net": -17.94
+      },
+      "2023": {
+       "trades": 154,
+       "net": -39.91
+      }
+     },
+     "ended_by": {
+      "target": 189,
+      "stop": 277,
+      "time": 3
+     },
+     "refused": {
+      "small": 589,
+      "rules": 813,
+      "loss_stop": 0
+     },
+     "average_cost": 0.2215,
+     "average_minutes": 28.3,
+     "average_size": 0.4046
+    }
+   ]
+  },
+  "mean_reversion ETHUSD": {
+   "picked": {
+    "adx_max": 20,
+    "width": 2.0
+   },
+   "tries": [
+    {
+     "setting": {
+      "adx_max": 20,
+      "width": 2.0
+     },
+     "trades": 859,
+     "net": -154.5276014325004,
+     "average": -0.17989243472933691,
+     "win_rate": 0.4109429569266589,
+     "break_even": 0.5026353181024724,
+     "profit_factor": 0.6903131233464063,
+     "max_drawdown": 156.97210177550045,
+     "average_win": 0.97578623156374,
+     "average_loss": 0.9861267612144281,
+     "account_stop_hit": "2023-04-21",
+     "by_year": {
+      "2020": {
+       "trades": 448,
+       "net": -63.15
+      },
+      "2021": {
+       "trades": 18,
+       "net": -0.0
+      },
+      "2022": {
+       "trades": 116,
+       "net": -19.47
+      },
+      "2023": {
+       "trades": 277,
+       "net": -71.91
+      }
+     },
+     "ended_by": {
+      "target": 338,
+      "stop": 496,
+      "time": 25
+     },
+     "refused": {
+      "small": 931,
+      "rules": 155,
+      "loss_stop": 0
+     },
+     "average_cost": 0.1876,
+     "average_minutes": 54.7,
+     "average_size": 0.4336
+    },
+    {
+     "setting": {
+      "adx_max": 20,
+      "width": 2.5
+     },
+     "trades": 747,
+     "net": -157.53642401949998,
+     "average": -0.21089213389491296,
+     "win_rate": 0.3989290495314592,
+     "break_even": 0.5066249853879079,
+     "profit_factor": 0.6463391624227289,
+     "max_drawdown": 159.53642401949983,
+     "average_win": 0.966135897464765,
+     "average_loss": 0.9920822304320711,
+     "account_stop_hit": "2022-12-29",
+     "by_year": {
+      "2020": {
+       "trades": 388,
+       "net": -81.11
+      },
+      "2021": {
+       "trades": 20,
+       "net": -0.0
+      },
+      "2022": {
+       "trades": 114,
+       "net": -16.98
+      },
+      "2023": {
+       "trades": 225,
+       "net": -59.44
+      }
+     },
+     "ended_by": {
+      "target": 282,
+      "stop": 444,
+      "time": 21
+     },
+     "refused": {
+      "small": 735,
+      "rules": 205,
+      "loss_stop": 0
+     },
+     "average_cost": 0.1902,
+     "average_minutes": 49.8,
+     "average_size": 0.4508
+    },
+    {
+     "setting": {
+      "adx_max": 25,
+      "width": 2.0
+     },
+     "trades": 1488,
+     "net": -286.40661796450036,
+     "average": -0.19247756583635778,
+     "win_rate": 0.40456989247311825,
+     "break_even": 0.502557782700842,
+     "profit_factor": 0.6725419936629528,
+     "max_drawdown": 291.4066179645006,
+     "average_win": 0.9771255091569772,
+     "average_loss": 0.9871740118250573,
+     "account_stop_hit": "2020-09-22",
+     "by_year": {
+      "2020": {
+       "trades": 764,
+       "net": -133.9
+      },
+      "2021": {
+       "trades": 30,
+       "net": -6.0
+      },
+      "2022": {
+       "trades": 225,
+       "net": -33.05
+      },
+      "2023": {
+       "trades": 469,
+       "net": -113.45
+      }
+     },
+     "ended_by": {
+      "target": 581,
+      "stop": 868,
+      "time": 39
+     },
+     "refused": {
+      "small": 1613,
+      "rules": 374,
+      "loss_stop": 0
+     },
+     "average_cost": 0.1844,
+     "average_minutes": 55.0,
+     "average_size": 0.4275
+    },
+    {
+     "setting": {
+      "adx_max": 25,
+      "width": 2.5
+     },
+     "trades": 1209,
+     "net": -262.0746534714997,
+     "average": -0.21676977127502042,
+     "win_rate": 0.3937138130686518,
+     "break_even": 0.5041510057194049,
+     "profit_factor": 0.6386924419227582,
+     "max_drawdown": 263.49884613949973,
+     "average_win": 0.9732687919464288,
+     "average_loss": 0.9895642543492493,
+     "account_stop_hit": "2020-09-08",
+     "by_year": {
+      "2020": {
+       "trades": 609,
+       "net": -125.52
+      },
+      "2021": {
+       "trades": 27,
+       "net": -1.0
+      },
+      "2022": {
+       "trades": 210,
+       "net": -44.03
+      },
+      "2023": {
+       "trades": 363,
+       "net": -91.53
+      }
+     },
+     "ended_by": {
+      "target": 456,
+      "stop": 721,
+      "time": 32
+     },
+     "refused": {
+      "small": 1140,
+      "rules": 395,
+      "loss_stop": 0
+     },
+     "average_cost": 0.1885,
+     "average_minutes": 50.2,
+     "average_size": 0.4356
+    }
+   ]
+  }
+ }
+}
