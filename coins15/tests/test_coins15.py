@@ -47,6 +47,7 @@ def test_names_left_out():
 
 def test_company_shares_are_left_out():
     t = made_up(start="2024-06-01", days=900)
+    t["names"] = t["names"].astype("U9")
     t["names"][5], t["names"][6] = "SNDKB", "ARB"
     for k in "ocv":
         t[k][:760, 5] = np.nan
