@@ -2,6 +2,7 @@
 
 Written December 28, 2026. `plan.json` holds the same figures for the program. A fingerprint of
 the plan and the code is saved with every result, and the unseen prices only open if it still matches.
+Anything changed since then is listed in [CHANGES.md](CHANGES.md).
 
 ## Prices
 

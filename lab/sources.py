@@ -1,9 +1,11 @@
 """Downloads free prices and turns them into 1-minute bars. Raw files are deleted at once
 and the bars stay in a private cache: no price file is ever saved in this project.
 
-EURUSD, XAUUSD: HistData.com ticks (bid and ask, clock fixed at UTC-5).
+EURUSD, XAUUSD: HistData.com ticks (bid and ask). Its clock runs 5 hours behind London's, summer
+time included (see CHANGES.md).
 ETHUSD: Binance Vision ETHUSDT 1-minute candles (personal research, credit: Binance Vision).
 """
+import datetime
 import io
 import re
 import time
@@ -11,6 +13,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import zipfile
+from zoneinfo import ZoneInfo
 
 import numpy as np
 
@@ -51,6 +54,12 @@ def day_number(yyyymmdd):
     return iso.astype("datetime64[D]").astype(np.int64)
 
 
+def summer_minutes(day, zone="Europe/London"):
+    """Minutes that this zone's clock is ahead of UTC at noon on a day (days since 1970)."""
+    noon = datetime.datetime(1970, 1, 1, 12, tzinfo=ZoneInfo(zone)) + datetime.timedelta(days=int(day))
+    return int(noon.utcoffset().total_seconds() // 60)
+
+
 def ticks_to_bars(csv):
     """HistData line: 20240102 170000123,1.10425,1.10430,0"""
     a = np.fromstring(csv.replace(b",", b" ").decode("ascii"), sep=" ")
@@ -61,7 +70,9 @@ def ticks_to_bars(csv):
     a = a[ok]
     days, inv = np.unique(a[:, 0].astype(np.int64), return_inverse=True)
     hms = a[:, 1].astype(np.int64) // 1000
-    minute = day_number(days)[inv] * 1440 + hms // 10000 * 60 + hms // 100 % 100 + 300   # to UTC
+    london = day_number(days)[inv] * 1440 + hms // 10000 * 60 + hms // 100 % 100 + 300
+    day, inv = np.unique(london // 1440, return_inverse=True)
+    minute = london - np.array([summer_minutes(d) for d in day])[inv]                    # to UTC
     order = np.argsort(minute, kind="stable")
     minute, mid, spr = minute[order], (a[order, 2] + a[order, 3]) / 2, a[order, 3] - a[order, 2]
     t, start, n = np.unique(minute, return_index=True, return_counts=True)

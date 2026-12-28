@@ -5,7 +5,7 @@ import zipfile
 import numpy as np
 import pytest
 
-from lab import bars, engine, run, sources, stats, strategies
+from lab import bars, check, engine, run, sources, stats, strategies
 from lab.plan import PLAN, fingerprint, months
 from tests.fake import START, flat, walk
 
@@ -297,6 +297,31 @@ def test_histdata_ticks():
     assert b["s"][0] == pytest.approx(0.00040 / 3)
     late = sources.ticks_to_bars(b"20231231 235959000,1.1,1.2,0\n")
     assert str(np.datetime64(int(late["t"][0]), "m")) == "2024-01-01T04:59"
+
+
+@pytest.mark.parametrize("day,hour,want", [
+    ("20240112", "17", "2024-01-12T22:00"),        # winter in both London and New York
+    ("20240712", "17", "2024-07-12T21:00"),        # summer in both
+    ("20240315", "16", "2024-03-15T21:00"),        # New York has changed its clocks, London hasn't
+    ("20240630", "23", "2024-07-01T03:00")])       # past midnight in London
+def test_histdata_clock_follows_london(day, hour, want):
+    b = sources.ticks_to_bars(f"{day} {hour}0000000,1.1,1.2,0\n".encode())
+    assert str(np.datetime64(int(b["t"][0]), "m")) == want
+
+
+def test_price_check_notices_a_wrong_clock(monkeypatch):
+    p = walk(400, step=0.00005, seed=2)
+    days = np.unique(p["t"] // 1440)
+    at = {}
+    for d in days:
+        k = np.searchsorted(p["t"], d * 1440 + 850 - sources.summer_minutes(d, "Europe/Berlin"))
+        at[str(np.datetime64(int(d), "D"))] = p["o"][k]
+    text = "TIME_PERIOD,OBS_VALUE\n" + "".join(f"{d},{v}\n" for d, v in at.items())
+    monkeypatch.setattr(sources, "get", lambda *a, **k: text.encode())
+    r = check.report("EURUSD", p, [(2020, 1), (2021, 1)], None)["second_source"]
+    n = "European Central Bank, "
+    assert r[n + "at its own time"]["middle_gap_pct"] == r[n + "summer"]["middle_gap_pct"] == 0
+    assert r[n + "an hour later"]["middle_gap_pct"] > 0.02 and r[n + "summer"]["days"] > 100
 
 
 def test_binance_minutes_in_both_clock_units():

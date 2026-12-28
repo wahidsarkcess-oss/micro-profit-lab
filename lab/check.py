@@ -13,7 +13,7 @@ CB = "https://api.exchange.coinbase.com/products/ETH-USD/candles?granularity=864
 
 def compare(p, days, other, minute):
     """Our price at that minute of the day against the other source's, in percent."""
-    want = np.array(days) * 1440 + minute
+    want = np.array(days) * 1440 + np.array(minute)
     k = np.searchsorted(p["t"], want)
     k = np.minimum(k, len(p["t"]) - 1)
     ok = np.abs(p["t"][k] - want) <= 5
@@ -32,8 +32,16 @@ def second_source(market, p, span, cache):
         rows = list(csv.DictReader(io.StringIO(sources.get(ECB.format(a, b)).decode())))
         rows = [r for r in rows if r["OBS_VALUE"] not in ("", "NaN")]
         d, v = [number(r["TIME_PERIOD"]) for r in rows], [float(r["OBS_VALUE"]) for r in rows]
-        # The ECB takes its rate at 14:10 in Frankfurt: 13:10 UTC in winter, 12:10 in summer.
-        return {"European Central Bank, " + n: compare(p, d, v, m) for n, m in (("13:10 UTC", 790), ("12:10 UTC", 730))}
+        # The ECB takes its rate at 14:10 in Frankfurt. An hour off would show up as a bigger gap.
+        true = np.array([850 - sources.summer_minutes(x, "Europe/Berlin") for x in d])
+        out, year = {}, np.array(d).astype("datetime64[D]").astype("datetime64[Y]").astype(int) + 1970
+        for n, shift in (("at its own time", 0), ("an hour earlier", -60), ("an hour later", 60)):
+            out["European Central Bank, " + n] = compare(p, d, v, true + shift)
+        summer = true == 730
+        for n, k in (("summer", summer), ("winter", ~summer), *((int(y), year == y) for y in np.unique(year))):
+            i = np.flatnonzero(k)
+            out[f"European Central Bank, {n}"] = compare(p, np.array(d)[i], np.array(v)[i], true[i])
+        return out
     if market == "ETHUSD":
         d, v, x, end = [], [], number(a), number(b)
         while x < end:
@@ -66,8 +74,9 @@ def report(market, p, span, cache):
                bad_bars=int(((p["h"] < p["l"]) | (p["o"] > p["h"]) | (p["o"] < p["l"])).sum()))
     if fx:
         opened = np.flatnonzero(gap > 1440) + 1
-        h, n = np.unique(hour[opened], return_counts=True)
-        out["week_opens_at_utc_hour"] = {int(a): int(b) for a, b in zip(h, n)}
+        ny = [int(t[k] % 1440 + sources.summer_minutes(t[k] // 1440, "America/New_York")) % 1440 // 60 for k in opened]
+        h, n = np.unique(ny, return_counts=True)
+        out["week_opens_at_new_york_hour"] = {int(a): int(b) for a, b in zip(h, n)}
         day = (hour >= 7) & (hour < 20) & (weekday < 5)
         out["source_spread_daytime"] = float(np.median(p["s"][day]))
         out["source_spread_21_to_23_utc"] = float(np.median(p["s"][(hour >= 21) & (hour < 23)]))
