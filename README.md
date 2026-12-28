@@ -11,6 +11,12 @@ can't place an order, pretend or real, with anyone.
 - **results/older.json:** every setting tried on 2020 to 2023.
 - **results/RESULTS.md and unseen.json:** the one test on 2024 to 2026, once it has run.
 
+## Second test: the 15 coins
+
+A separate question, in its own folder: does holding the strongest of 15 big coins for weeks beat
+holding Bitcoin? See [its plan](coins15/PLAN.md). It has its own rules, prices and results, and changes
+nothing in the first test. It runs under Actions as "3. The 15-coin test".
+
 ## Running it
 
 It runs on GitHub, under Actions, and needs Python 3.13 with numpy.

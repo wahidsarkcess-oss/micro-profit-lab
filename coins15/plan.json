@@ -1,0 +1,37 @@
+{
+ "written": "2026-12-28",
+ "last_month": "2026-11",
+ "older_ends": "2022-01-02",
+ "newer_first_buy": "2022-01-03",
+ "newer_ends": "2026-11-29",
+ "coins": 15,
+ "size_days": 90,
+ "min_history_days": 90,
+ "pegged_below_daily_move": 0.007,
+ "btc_average_days": 200,
+ "groups": 4,
+ "settings": [
+  {"back_days": 28, "hold": 3},
+  {"back_days": 28, "hold": 5},
+  {"back_days": 84, "hold": 3},
+  {"back_days": 84, "hold": 5}
+ ],
+ "start_money": 1000,
+ "fee": 0.001,
+ "slippage_btc_eth": 0.001,
+ "slippage_other": 0.0025,
+ "stopped_trading_loss": 0.10,
+ "random_sets": 5000,
+ "reshuffles": 10000,
+ "reshuffle_block_weeks": 8,
+ "seed": 20261228,
+ "pass": {
+  "min_years_ahead": 3,
+  "max_random_share": 0.05,
+  "min_reshuffles_ahead": 0.90,
+  "stress_cost_factor": 2.0,
+  "extra_delay_days": 1,
+  "min_groups_ahead": 3
+ },
+ "not_coins": ["USDC","TUSD","USDS","USDSB","PAX","USDP","BUSD","DAI","SUSD","UST","USTC","FDUSD","GUSD","AEUR","EUR","EURI","GBP","AUD","TRY","BRL","XUSD","USD1","BFUSD","USDE","RLUSD","USDD","FRAX","LUSD","BKRW","IDRT","BIDR","BVND","NGN","RUB","UAH","ZAR","PAXG","XAUT","XAU","WBTC","BTCB","BTCST","WBETH","BETH","STETH","WSTETH","BNSOL","JITOSOL"]
+}

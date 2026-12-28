@@ -1,0 +1,40 @@
+name: 3. The 15-coin test
+on:
+  workflow_dispatch:
+    inputs:
+      step:
+        description: prices, then older, then newer (works once)
+        type: choice
+        required: true
+        options: [prices, older, newer]
+permissions:
+  contents: write
+concurrency:
+  group: lab
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      STEP: ${{ inputs.step }}
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main}
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.13"}
+      - run: python -m pip install --quiet numpy==2.5.3 pytest==9.1.1
+      - run: python -m pytest -q coins15
+      - uses: actions/cache@v4
+        with:
+          path: cache
+          key: coins15-2026-11
+      - run: python -m coins15.run "$STEP"
+      - name: Save the results
+        run: |
+          git config user.name "micro-profit-lab"
+          git config user.email "lab@localhost"
+          git add coins15/results
+          git diff --cached --quiet && exit 0
+          git commit -q -m "15 coins: $STEP [skip ci]"
+          git pull -q --rebase origin main && git push -q origin HEAD:main
