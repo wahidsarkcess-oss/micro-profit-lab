@@ -19,7 +19,8 @@ So the 15 are chosen again every week, from what was known that evening:
 - A coin needs 90 days in a row of trading first. If trading stops for even a day, it starts again
   as a new coin. That also covers a name that was given to a different coin, such as LUNA.
 - Left out: dollar and other currency coins, gold coins, wrapped copies and leveraged tokens (the
-  list is in `plan.json`), and anything that moves under 0.7% on a usual day, which acts like one.
+  list is in `plan.json`), and anything that moves under 0.7% on a usual day, which acts like one. Company shares sold as tokens are left out too
+  (added before any result, see [CHANGES.md](CHANGES.md)).
 
 What bias is left: Binance chose which coins to list, and only coins priced in USDT there count.
 A coin that failed before Binance listed it is missing, but it couldn't have been bought there either.

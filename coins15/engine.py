@@ -14,6 +14,9 @@ class Prices:
         self.allowed = np.array([is_coin(n, self.at) and n not in banned and (only is None or n in only)
                                  for n in self.names])
         there = ~np.isnan(self.c)
+        fresh = [not there[:max(0, self.row(PLAN["stock_tokens_from"])), j].any() for j in range(len(self.names))]
+        self.stocks = np.array([a and str(n).endswith("B") for a, n in zip(fresh, self.names)])
+        self.allowed &= ~self.stocks
         run = np.zeros(there.shape, int)                  # days in a row with trading, up to today
         for i in range(len(run)):
             run[i] = np.where(there[i], (run[i - 1] if i else 0) + 1, 0)

@@ -43,9 +43,11 @@ def prices():
     p = engine.Prices(cut(t, PLAN["newer_ends"]))
     start, last = first_monday(p), day(PLAN["newer_ends"])
     mondays = range(day(start), last + 1, 7)
-    seen, jumps, stops = {}, [], []
+    seen, jumps, stops, near = {}, [], [], {}
     for d in mondays:
         i = p.row(d) - 1
+        for j in p.biggest(i, 25)[PLAN["coins"]:]:
+            near.setdefault(str(text(d))[:4], set()).add(str(p.names[j]))
         for j in p.biggest(i):
             y = str(text(d))[:4]
             seen.setdefault(y, {}).setdefault(str(p.names[j]), 0)
@@ -76,6 +78,10 @@ def prices():
                compared_with_coinbase=compare,
                stopped_while_among_the_15=sorted(set(stops)), overnight_jumps_among_the_15=sorted(set(jumps)),
                weeks_among_the_15={y: dict(sorted(v.items(), key=lambda x: -x[1])) for y, v in seen.items()},
+               places_16_to_25={y: sorted(v) for y, v in near.items()},
+               newest_names=sorted(str(n) for j, n in enumerate(p.names)
+                                   if np.flatnonzero(~np.isnan(p.c[:, j]))[:1].sum() > p.row("2025-06-01")),
+               taken_as_company_shares=[str(n) for n, x in zip(p.names, p.stocks) if x],
                left_out=[str(n) for n, ok in zip(p.names, p.allowed) if not ok])
     save("prices.json", out)
     print(json.dumps(out, indent=1))

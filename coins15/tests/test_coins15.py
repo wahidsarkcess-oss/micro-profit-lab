@@ -45,6 +45,15 @@ def test_names_left_out():
     assert engine.is_coin("JUP", {"BTC": 0})
 
 
+def test_company_shares_are_left_out():
+    t = made_up(start="2024-06-01", days=900)
+    t["names"][5], t["names"][6] = "SNDKB", "ARB"
+    for k in "ocv":
+        t[k][:760, 5] = np.nan
+    p = engine.Prices(t)
+    assert p.stocks[5] and not p.stocks[6] and 5 not in p.biggest(890) and 6 in p.biggest(890)
+
+
 def test_a_pegged_coin_under_any_name_is_left_out():
     t = made_up()
     t["c"][:, 5] = 1 + 0.0005 * np.sin(np.arange(len(t["c"])))

@@ -33,5 +33,6 @@
   "extra_delay_days": 1,
   "min_groups_ahead": 3
  },
+ "stock_tokens_from": "2026-06-01",
  "not_coins": ["USDC","TUSD","USDS","USDSB","PAX","USDP","BUSD","DAI","SUSD","UST","USTC","FDUSD","GUSD","AEUR","EUR","EURI","GBP","AUD","TRY","BRL","XUSD","USD1","BFUSD","USDE","RLUSD","USDD","FRAX","LUSD","BKRW","IDRT","BIDR","BVND","NGN","RUB","UAH","ZAR","PAXG","XAUT","XAU","WBTC","BTCB","BTCST","WBETH","BETH","STETH","WSTETH","BNSOL","JITOSOL"]
 }
