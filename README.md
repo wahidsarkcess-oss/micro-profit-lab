@@ -14,7 +14,7 @@ can't place an order, pretend or real, with anyone.
 ## Second test: the 15 coins
 
 A separate question, in its own folder: does holding the strongest of 15 big coins for weeks beat
-holding Bitcoin? See [its plan](coins15/PLAN.md). It has its own rules, prices and results, and changes
+holding Bitcoin? The answer was no: see [the results](coins15/results/RESULTS.md) and [its plan](coins15/PLAN.md). It has its own rules, prices and results, and changes
 nothing in the first test. It runs under Actions as "3. The 15-coin test".
 
 ## Running it
