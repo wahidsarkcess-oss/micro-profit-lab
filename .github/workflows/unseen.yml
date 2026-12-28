@@ -1,0 +1,27 @@
+name: 2. Unseen test (once)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: lab
+  cancel-in-progress: false
+jobs:
+  run:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main}
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.13"}
+      - run: python -m pip install --quiet numpy==2.5.3 pytest==9.1.1
+      - run: python -m pytest -q
+      - uses: actions/cache/restore@v4
+        with:
+          path: cache
+          key: prices-none
+          restore-keys: prices-
+      - run: python -m lab.run unseen
+      - run: sh .github/save.sh "Unseen prices tested, once"
